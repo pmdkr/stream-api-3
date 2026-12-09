@@ -1,6 +1,6 @@
-package WTF;
+package WTF.stream;
 import java.util.*;
-import java.util.stream.*;
+
 public class FindingDuplicate {
 
 
